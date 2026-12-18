@@ -23,7 +23,7 @@ Diffusion-based dense pedestrian inertial motion estimation. Reduced absolute tr
 **PRIME — ICRA 2027 (under review)**
 Predictive real-time inertial motion estimation. Built a TensorRT FP32 engine from ONNX for Jetson Orin Nano (15 W) running in under 7 ms per inference; benchmarked FP32 against INT8 and characterized TensorRT/CUDA execution-split overhead.
 
-**InertialBridge — ICLR 2027 (under review)**
+**InertialBridge**
 Structure-aware denoising of IMU trajectories using a variational-autoencoder-conditioned bridge-matching model.
 
 **Edge and FPGA deployment**
@@ -36,7 +36,7 @@ Deployed qwen3.8:27b, qwen3.5:122b, and gemma4 models across eight GPUs on five 
 
 - **I.-H. Lu**, D.-S. Han. "PedestrianDiffusion: Spectral Noise-Conditioned Dense Pedestrian Inertial Motion Estimation." *IEEE Internet of Things Journal*, 2026.
 - **I.-H. Lu**, D.-S. Han. "PRIME: Predictive Real-Time Inertial Motion Estimation." *ICRA 2027* (under review).
-- **I.-H. Lu**, D.-S. Han. "InertialBridge: Efficient Structure-Aware Denoising of IMU Trajectories via Variational Autoencoder Conditional Bridge Matching." *ICLR 2027* (under review).
+
 - **I.-H. Lu**, D.-S. Han. "Optimizing GNSS Indoor/Outdoor Detection: Balancing Observation Window and Sampling for Accuracy and Responsiveness." *IPIN 2024*.
 - J. Kim, J. Park, **I.-H. Lu**. "Hyperbutton: In-Video Question Answering via Interactive Buttons and Hyperlinks." *Asian CHI Symposium 2021*.
 
